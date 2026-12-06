@@ -26,7 +26,10 @@
     { "id": "ece497", "name": "课程 · ECE497 ECG DNN", "color": "#0ea5e9", "group": "课程" },
     { "id": "so101", "name": "SO101&VLA", "color": "#f59e0b", "group": "Personal" },
     { "id": "edge-ai", "name": "课程 · Edge AI Computing", "color": "#0d9488", "group": "课程" },
-    { "id": "ece343", "name": "课程 · ECE343 EM", "color": "#ea580c", "group": "课程" }
+    { "id": "ece343", "name": "课程 · ECE343 EM", "color": "#ea580c", "group": "课程" },
+    { "id": "ece320", "name": "课程 · ECE320 Control", "color": "#2563eb", "group": "课程" },
+    { "id": "ece332", "name": "课程 · ECE332 Comp Arch", "color": "#9333ea", "group": "课程" },
+    { "id": "csse461", "name": "课程 · CSSE461 CV", "color": "#16a34a", "group": "课程" }
   ],
   "tasks": [
     {
@@ -530,7 +533,84 @@
     { "id": "ms-343-ex2", "trackId": "ece343", "title": "Exam 2", "date": "2027-02-03", "hard": true, "note": "lab 时段（周三）课内考试，准备落在前一两天" },
     { "id": "ms-343-lab-par", "trackId": "ece343", "title": "Lab: Layout Parasitics with CST", "date": "2027-02-10", "note": "lab 时段（周三）课内" },
     { "id": "ms-343-lab-vna", "trackId": "ece343", "title": "Lab: VNA Measurement of Capacitors", "date": "2027-02-17", "note": "lab 时段（周三）课内" },
-    { "id": "ms-343-review", "trackId": "ece343", "title": "最后一课 Course Review", "date": "2027-02-19" }
+    { "id": "ms-343-review", "trackId": "ece343", "title": "最后一课 Course Review", "date": "2027-02-19" },
+    { "id": "ms-320-pre2", "trackId": "ece320", "title": "Prelab 02", "date": "2026-12-07", "hard": true, "note": "11:59 PM；Gmail 里没看到提交确认，交过了就直接勾掉" },
+    {
+      "id": "ms-320-lab1",
+      "trackId": "ece320",
+      "title": "Lab Assignment 01（verification sheet）",
+      "date": "2026-12-08",
+      "hard": true,
+      "note": "5:00 PM；Gmail 里没看到提交确认，交过了就直接勾掉"
+    },
+    { "id": "ms-320-ps2", "trackId": "ece320", "title": "Problem Set 02", "date": "2026-12-10", "hard": true, "note": "11:59 PM；problem 5 要等周一 12/7 的 lecture" },
+    { "id": "ms-320-q2", "trackId": "ece320", "title": "Quiz 2", "date": "2026-12-11", "hard": true, "note": "Moodle 1:00 PM，准备落在前一天" },
+    { "id": "ms-320-q3", "trackId": "ece320", "title": "Quiz 3", "date": "2026-12-18", "hard": true, "note": "准备落在前一天" },
+    { "id": "ms-320-q4", "trackId": "ece320", "title": "Quiz 4", "date": "2027-01-08", "hard": true, "note": "准备落在前一天" },
+    { "id": "ms-320-q5", "trackId": "ece320", "title": "Quiz 5", "date": "2027-01-22", "hard": true, "note": "准备落在前一天" },
+    { "id": "ms-320-q6", "trackId": "ece320", "title": "Quiz 6", "date": "2027-01-29", "hard": true, "note": "准备落在前一天" },
+    { "id": "ms-320-q7", "trackId": "ece320", "title": "Quiz 7", "date": "2027-02-05", "hard": true, "note": "准备落在前一天" },
+    { "id": "ms-320-mt1", "trackId": "ece320", "title": "Midterm Exam 01", "date": "2027-01-15", "hard": true, "note": "课内考试，Lec 1-12" },
+    { "id": "ms-320-mt2", "trackId": "ece320", "title": "Midterm Exam 02", "date": "2027-02-12", "hard": true, "note": "课内考试，Lec 13-22" },
+    { "id": "ms-320-prac", "trackId": "ece320", "title": "Lab Practical (MATLAB)", "date": "2027-02-17", "hard": true, "note": "lab 时段课内" },
+    { "id": "ms-320-lab2x", "trackId": "ece320", "title": "Lab 2: On-Off and Proportional Control of a Wheel", "date": "2026-12-09", "note": "周三 lab" },
+    { "id": "ms-320-lab3x", "trackId": "ece320", "title": "Lab 3: Filtering and Proportional Control of a Wheel", "date": "2026-12-16", "note": "周三 lab" },
+    { "id": "ms-320-lab4x", "trackId": "ece320", "title": "Lab 4: Modeling and Model Matching", "date": "2027-01-06", "note": "周三 lab" },
+    { "id": "ms-320-lab5x", "trackId": "ece320", "title": "Lab 5: PID Control of a Wheel", "date": "2027-01-13", "note": "周三 lab" },
+    { "id": "ms-320-lab6x", "trackId": "ece320", "title": "Lab 6: Classical Control of a Tilt Table", "date": "2027-01-20", "note": "周三 lab" },
+    { "id": "ms-320-lab7x", "trackId": "ece320", "title": "Lab 7: Modeling of a Tilt Table", "date": "2027-01-27", "note": "周三 lab" },
+    { "id": "ms-320-lab8x", "trackId": "ece320", "title": "Lab 8: Modern Control of a Tilt Table", "date": "2027-02-03", "note": "周三 lab" },
+    { "id": "ms-320-lab9x", "trackId": "ece320", "title": "Lab 9: Simulink, PI-D and I-PD", "date": "2027-02-10", "note": "周三 lab" },
+    { "id": "ms-332-hw1", "trackId": "ece332", "title": "HW #1", "date": "2026-12-08", "hard": true },
+    { "id": "ms-332-memo2", "trackId": "ece332", "title": "Memo #2", "date": "2026-12-10", "hard": true },
+    { "id": "ms-332-topics", "trackId": "ece332", "title": "Project Topics", "date": "2026-12-11", "hard": true },
+    { "id": "ms-332-hw2", "trackId": "ece332", "title": "HW #2", "date": "2026-12-15", "hard": true },
+    { "id": "ms-332-memo3", "trackId": "ece332", "title": "Memo #3", "date": "2026-12-17", "hard": true },
+    { "id": "ms-332-topic", "trackId": "ece332", "title": "Topic Choice", "date": "2026-12-18", "hard": true },
+    { "id": "ms-332-hw3", "trackId": "ece332", "title": "HW #3", "date": "2027-01-05", "hard": true },
+    { "id": "ms-332-memo4", "trackId": "ece332", "title": "Memo #4", "date": "2027-01-14", "hard": true },
+    { "id": "ms-332-bib", "trackId": "ece332", "title": "Annotated Bibliography", "date": "2027-01-15", "hard": true },
+    { "id": "ms-332-hw4", "trackId": "ece332", "title": "HW #4", "date": "2027-01-19", "hard": true },
+    { "id": "ms-332-hw5", "trackId": "ece332", "title": "HW #5", "date": "2027-01-28", "hard": true },
+    { "id": "ms-332-memo5", "trackId": "ece332", "title": "Memo #5", "date": "2027-01-29", "hard": true },
+    { "id": "ms-332-paper", "trackId": "ece332", "title": "Final Paper", "date": "2027-02-11", "hard": true },
+    { "id": "ms-332-memo6", "trackId": "ece332", "title": "Memo #6", "date": "2027-02-19", "hard": true },
+    { "id": "ms-332-draft", "trackId": "ece332", "title": "First Draft（课上 peer review）", "date": "2027-01-25", "hard": true, "note": "课上互评，稿子要在这之前写好" },
+    { "id": "ms-332-ex1", "trackId": "ece332", "title": "Exam #1", "date": "2027-01-08", "hard": true, "note": "课内考试，准备落在前一两天（1/7 课上 review）" },
+    { "id": "ms-332-ex2", "trackId": "ece332", "title": "Exam #2", "date": "2027-02-05", "hard": true, "note": "课内考试，准备落在前一两天（2/4 课上 review）" },
+    { "id": "ms-461-hw1", "trackId": "csse461", "title": "hw1", "date": "2026-12-08", "hard": true },
+    { "id": "ms-461-hw2", "trackId": "csse461", "title": "hw2", "date": "2026-12-14", "hard": true },
+    { "id": "ms-461-sfm", "trackId": "csse461", "title": "sfmLab", "date": "2026-12-15", "hard": true },
+    { "id": "ms-461-hw3", "trackId": "csse461", "title": "hw3", "date": "2026-12-18", "hard": true },
+    { "id": "ms-461-hw4", "trackId": "csse461", "title": "hw4", "date": "2027-01-11", "hard": true, "note": "老师说 1/4 以后的安排都很 TBD" },
+    {
+      "id": "ms-461-mid",
+      "trackId": "csse461",
+      "title": "Midterm assessment（design problem）",
+      "date": "2027-01-15",
+      "hard": true,
+      "note": "课内；老师说 1/4 以后的安排都很 TBD"
+    },
+    {
+      "id": "ms-461-auto",
+      "trackId": "csse461",
+      "title": "autostitch",
+      "date": "2027-01-20",
+      "hard": true,
+      "note": "原文写 Wed. 1/21，但 2027 年 1/21 是周四，按早的周三 1/20 放；老师说 1/4 以后的安排都很 TBD"
+    },
+    { "id": "ms-461-d1cp", "trackId": "csse461", "title": "depth1 checkpoint", "date": "2027-01-29", "hard": true, "note": "可以申请延期；老师说 1/4 以后的安排都很 TBD" },
+    { "id": "ms-461-d1", "trackId": "csse461", "title": "depth1", "date": "2027-02-04", "hard": true, "note": "老师说 1/4 以后的安排都很 TBD" },
+    { "id": "ms-461-hw5", "trackId": "csse461", "title": "hw5", "date": "2027-02-08", "hard": true, "note": "老师说 1/4 以后的安排都很 TBD" },
+    {
+      "id": "ms-461-prop",
+      "trackId": "csse461",
+      "title": "Final project proposal",
+      "date": "2027-02-10",
+      "hard": true,
+      "note": "原文写 Wed. 2/11，但 2027 年 2/11 是周四，按早的周三 2/10 放；老师说 1/4 以后的安排都很 TBD"
+    },
+    { "id": "ms-461-d2", "trackId": "csse461", "title": "depth2", "date": "2027-02-11", "hard": true, "note": "老师说 1/4 以后的安排都很 TBD" }
   ],
   "todos": [
     {
@@ -643,7 +723,12 @@
     { "id": "td-02ea", "title": "P5 两版各 eval 20 次", "date": "2026-12-06", "taskId": "tk-surf-m2" },
     { "id": "td-gd9g", "title": "配 async inference（baseline eval 要用）", "date": "2026-12-03", "taskId": "tk-c5y6" },
     { "id": "td-oaeo", "title": "D2b tactile 对齐：录 2 条回放，确认和相机同步", "date": "2026-12-01", "taskId": "tk-surf-demo" },
-    { "id": "td-343-ps4", "title": "Problem Set 4 起发布后从 Gradescope 补 ddl", "trackId": "ece343" }
+    { "id": "td-343-ps4", "title": "Problem Set 4 起发布后从 Gradescope 补 ddl", "trackId": "ece343" },
+    { "id": "td-320-final", "title": "Final Exam（期末周，日期待定）", "trackId": "ece320" },
+    { "id": "td-320-moodle", "title": "Problem Set 03 起、后面的 prelab 和 lab assignment：等 Moodle 提醒邮件出来再补 ddl", "trackId": "ece320" },
+    { "id": "td-332-pres", "title": "Project Presentation（2/11 到 2/18 之间，具体哪天待定）", "trackId": "ece332" },
+    { "id": "td-461-pres", "title": "Final project presentation（2/18 或 2/19，哪天待定）", "trackId": "csse461" },
+    { "id": "td-461-final", "title": "finalProject 截止（期末周，日期待定）", "trackId": "csse461" }
   ],
   "blocks": [
     {
