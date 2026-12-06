@@ -610,7 +610,191 @@
       "hard": true,
       "note": "原文写 Wed. 2/11，但 2027 年 2/11 是周四，按早的周三 2/10 放；老师说 1/4 以后的安排都很 TBD"
     },
-    { "id": "ms-461-d2", "trackId": "csse461", "title": "depth2", "date": "2027-02-11", "hard": true, "note": "老师说 1/4 以后的安排都很 TBD" }
+    { "id": "ms-461-d2", "trackId": "csse461", "title": "depth2", "date": "2027-02-11", "hard": true, "note": "老师说 1/4 以后的安排都很 TBD" },
+    {
+      "id": "ms-320-pre3",
+      "trackId": "ece320",
+      "title": "Prelab 03（推断）",
+      "date": "2026-12-14",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-pre4",
+      "trackId": "ece320",
+      "title": "Prelab 04（推断）",
+      "date": "2027-01-04",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-pre5",
+      "trackId": "ece320",
+      "title": "Prelab 05（推断）",
+      "date": "2027-01-11",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-pre6",
+      "trackId": "ece320",
+      "title": "Prelab 06（推断）",
+      "date": "2027-01-18",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准；1/18 MLK 没课，这次可能挪，待确认"
+    },
+    {
+      "id": "ms-320-pre7",
+      "trackId": "ece320",
+      "title": "Prelab 07（推断）",
+      "date": "2027-01-25",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-pre8",
+      "trackId": "ece320",
+      "title": "Prelab 08（推断）",
+      "date": "2027-02-01",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-pre9",
+      "trackId": "ece320",
+      "title": "Prelab 09（推断）",
+      "date": "2027-02-08",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-lab2a",
+      "trackId": "ece320",
+      "title": "Lab Assignment 02（推断）",
+      "date": "2026-12-15",
+      "hard": true,
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-lab3a",
+      "trackId": "ece320",
+      "title": "Lab Assignment 03（推断）",
+      "date": "2027-01-05",
+      "hard": true,
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准；跨寒假，待确认"
+    },
+    {
+      "id": "ms-320-lab4a",
+      "trackId": "ece320",
+      "title": "Lab Assignment 04（推断）",
+      "date": "2027-01-12",
+      "hard": true,
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-lab5a",
+      "trackId": "ece320",
+      "title": "Lab Assignment 05（推断）",
+      "date": "2027-01-19",
+      "hard": true,
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-lab6a",
+      "trackId": "ece320",
+      "title": "Lab Assignment 06（推断）",
+      "date": "2027-01-26",
+      "hard": true,
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-lab7a",
+      "trackId": "ece320",
+      "title": "Lab Assignment 07（推断）",
+      "date": "2027-02-02",
+      "hard": true,
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-lab8a",
+      "trackId": "ece320",
+      "title": "Lab Assignment 08（推断）",
+      "date": "2027-02-09",
+      "hard": true,
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-lab9a",
+      "trackId": "ece320",
+      "title": "Lab Assignment 09（推断）",
+      "date": "2027-02-16",
+      "hard": true,
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-ps3",
+      "trackId": "ece320",
+      "title": "Problem Set 03（推断）",
+      "date": "2026-12-17",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-ps4",
+      "trackId": "ece320",
+      "title": "Problem Set 04（推断）",
+      "date": "2027-01-07",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-ps5",
+      "trackId": "ece320",
+      "title": "Problem Set 05（推断）",
+      "date": "2027-01-14",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准；Midterm 01 那周，可能没有，待确认"
+    },
+    {
+      "id": "ms-320-ps6",
+      "trackId": "ece320",
+      "title": "Problem Set 06（推断）",
+      "date": "2027-01-21",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-ps7",
+      "trackId": "ece320",
+      "title": "Problem Set 07（推断）",
+      "date": "2027-01-28",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-ps8",
+      "trackId": "ece320",
+      "title": "Problem Set 08（推断）",
+      "date": "2027-02-04",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+    },
+    {
+      "id": "ms-320-ps9",
+      "trackId": "ece320",
+      "title": "Problem Set 09（推断）",
+      "date": "2027-02-11",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准；Midterm 02 那周，可能没有，待确认"
+    },
+    {
+      "id": "ms-320-ps10",
+      "trackId": "ece320",
+      "title": "Problem Set 10（推断）",
+      "date": "2027-02-18",
+      "hard": true,
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准；最后一周，可能没有，待确认"
+    }
   ],
   "todos": [
     {
@@ -725,7 +909,7 @@
     { "id": "td-oaeo", "title": "D2b tactile 对齐：录 2 条回放，确认和相机同步", "date": "2026-12-01", "taskId": "tk-surf-demo" },
     { "id": "td-343-ps4", "title": "Problem Set 4 起发布后从 Gradescope 补 ddl", "trackId": "ece343" },
     { "id": "td-320-final", "title": "Final Exam（期末周，日期待定）", "trackId": "ece320" },
-    { "id": "td-320-moodle", "title": "Problem Set 03 起、后面的 prelab 和 lab assignment：等 Moodle 提醒邮件出来再补 ddl", "trackId": "ece320" },
+    { "id": "td-320-moodle", "title": "ECE320 标了（推断）的截止以 Moodle 为准，有变动再改", "trackId": "ece320" },
     { "id": "td-332-pres", "title": "Project Presentation（2/11 到 2/18 之间，具体哪天待定）", "trackId": "ece332" },
     { "id": "td-461-pres", "title": "Final project presentation（2/18 或 2/19，哪天待定）", "trackId": "csse461" },
     { "id": "td-461-final", "title": "finalProject 截止（期末周，日期待定）", "trackId": "csse461" }
