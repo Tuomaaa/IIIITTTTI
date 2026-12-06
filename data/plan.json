@@ -111,23 +111,6 @@
       "progress": 1
     },
     {
-      "id": "tk-surf-demo",
-      "trackId": "surf-act",
-      "title": "采集（到货后）：D2b tactile 对齐、D3 50 条 demo（同步录 tactile）",
-      "start": "2026-12-01",
-      "end": "2026-12-02",
-      "focus": ["2026-12-01", "2026-12-02"],
-      "baseline": "2026-11-05",
-      "slips": [
-        { "at": "2026-11-05", "from": "2026-11-05", "to": "2026-11-07", "by": "user" },
-        { "at": "2026-11-05", "from": "2026-11-07", "to": "2026-11-08", "reason": "改成无触觉 ACT，不再做简易传感器，周末做", "by": "user" },
-        { "at": "2026-11-22", "from": "2026-11-08", "to": "2026-11-23", "reason": "11/22 一周重排（开学前计划）", "by": "agent" },
-        { "at": "2026-11-23", "from": "2026-11-23", "to": "2026-11-26", "reason": "今天不想搞 SURF，等 Mouser 零件（11/23 发货，估计两三天到）", "by": "user" },
-        { "at": "2026-11-25", "from": "2026-11-26", "to": "2026-11-28", "reason": "拆分：到货前部分拆成 tk-c5y6；Mouser 零件 UPS 周五 11/27 到，按到货日拆两段重排", "by": "agent" },
-        { "at": "2026-11-30", "from": "2026-11-28", "to": "2026-12-02", "reason": "11/30 整体重排：Yu She 邮件硬线从 12/4 改到 12/7（用户决定）", "by": "agent" }
-      ]
-    },
-    {
       "id": "tk-surf-latency",
       "trackId": "surf-act",
       "title": "阶段 2：rollout 中测接触到推理的延迟",
@@ -161,22 +144,6 @@
       "progress": 1
     },
     {
-      "id": "tk-surf-bayes",
-      "trackId": "surf-bay",
-      "title": "M1 离线对比：TacVLA threshold / improved threshold / Bayes filter（延迟、误报）",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "baseline": "2026-11-09",
-      "slips": [
-        { "at": "2026-11-05", "from": "2026-11-09", "to": "2026-11-15", "reason": "等jlc", "by": "user" },
-        { "at": "2026-11-22", "from": "2026-11-15", "to": "2026-11-24", "reason": "11/22 一周重排（开学前计划）", "by": "agent" },
-        { "at": "2026-11-23", "from": "2026-11-24", "to": "2026-11-27", "reason": "今天不想搞 SURF，等 Mouser 零件（11/23 发货，估计两三天到）", "by": "user" },
-        { "at": "2026-11-25", "from": "2026-11-27", "to": "2026-11-29", "reason": "要用 D3 的 tactile 数据，Mouser 零件 UPS 周五 11/27 到，按到货日拆两段重排", "by": "agent" },
-        { "at": "2026-11-30", "from": "2026-11-29", "to": "2026-12-03", "reason": "11/30 整体重排：Yu She 邮件硬线从 12/4 改到 12/7（用户决定）", "by": "agent" }
-      ],
-      "focus": ["2026-12-03"]
-    },
-    {
       "id": "tk-surf-pt",
       "trackId": "surf-bay",
       "title": "移植到 F411，按 sensor 频率输出 p_t（可选）",
@@ -198,20 +165,6 @@
       "done": true,
       "doneAt": "2026-11-22",
       "progress": 1
-    },
-    {
-      "id": "tk-surf-heng",
-      "trackId": "surf-out",
-      "title": "小红书私信 Heng Zhang：soft/learnable gating 踩过什么坑（附传感器照片）",
-      "start": "2026-11-23",
-      "end": "2026-11-23",
-      "baseline": "2026-10-31",
-      "slips": [
-        { "at": "2026-10-29", "from": "2026-10-31", "to": "2026-11-06", "reason": "用户推到下周", "by": "user" },
-        { "at": "2026-11-22", "from": "2026-11-06", "to": "2026-11-23", "reason": "有了具体技术问题（gate 是不是坑），11/22 重排", "by": "agent" }
-      ],
-      "focus": ["2026-11-23"],
-      "note": "身份已确认（小红书「张教授的小黑板」）：在 Yu She 组做过约半年访问学者，IIT/Genova PhD 毕业，现在 CMU 博后。Yu She 那封仍 11/30 带结果发"
     },
     {
       "id": "tk-surf-draft",
@@ -264,25 +217,6 @@
       "note": "F-1 在美国读书走 1/15 priority。推荐信链接要提交后才发，所以 12/14 前提交（Yu She 回信后最好，最晚不等），给 Berry 留够时间"
     },
     {
-      "id": "tk-fall-finals",
-      "trackId": "school",
-      "title": "Fall 期末考试周",
-      "start": "2026-11-16",
-      "end": "2026-11-19",
-      "hard": true,
-      "note": "11/16 8am 到 11/19 5pm"
-    },
-    {
-      "id": "tk-416-final",
-      "trackId": "csse416",
-      "title": "Final Project（Sprint 1 → 2 → 展示）",
-      "start": "2026-10-29",
-      "end": "2026-11-13",
-      "hard": true,
-      "note": "11/13 交 code、slides、reflections"
-    },
-    { "id": "tk-232-p9", "trackId": "csse232", "title": "Practical9 Pipelined Processor III", "start": "2026-11-06", "end": "2026-11-12" },
-    {
       "id": "tk-arm-check",
       "trackId": "merl-arm",
       "title": "确认所有 existing arm working",
@@ -295,19 +229,6 @@
       "slips": [{ "at": "2026-10-30", "from": "2026-10-30", "to": "2026-11-02", "reason": "a c e 放到周一测，c 几乎好了", "by": "user" }],
       "done": true,
       "doneAt": "2026-11-02"
-    },
-    { "id": "tk-arm-print", "trackId": "merl-arm", "title": "Print new arm part", "start": "2026-10-29", "end": "2026-11-06" },
-    {
-      "id": "tk-arm-build",
-      "trackId": "merl-arm",
-      "title": "Build 4 more arm",
-      "start": "2026-10-29",
-      "end": "2026-11-13",
-      "focus": ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06"],
-      "note": "11/10：两台在 technician 那边等 parts，然后调试；一台组装完，装上 Arduino 后送 technician；一台组装约 50%。卡在找合适 size 的螺丝",
-      "baseline": "2026-11-06",
-      "slips": [{ "at": "2026-11-10", "from": "2026-11-06", "to": "2026-11-13", "reason": "等 parts，还没找到合适 size 的螺丝", "by": "user" }],
-      "progress": 0.5
     },
     { "id": "tk-so-b", "trackId": "so101", "title": "B 赌狗篇硬件", "start": "2026-11-20", "end": "2026-11-23", "note": "flexible，无硬 ddl；日期是暂排", "parked": true },
     {
@@ -329,24 +250,6 @@
       "end": "2027-01-03",
       "note": "flexible，无硬 ddl；日期是暂排",
       "parked": true
-    },
-    { "id": "tk-551-proj", "trackId": "ece551", "title": "ECE551 Project", "start": "2026-10-29", "end": "2026-11-19", "note": "Paper and Pres 在期末周，具体日期待定" },
-    {
-      "id": "tk-surf-gt",
-      "trackId": "surf-act",
-      "title": "G1 相机标接触真值（两爪对碰记为无物体接触）",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "note": "从实验设计拆出来；等 FPC 到货后再排 focus",
-      "baseline": "2026-11-14",
-      "slips": [
-        { "at": "2026-11-10", "from": "2026-11-14", "to": "2026-11-15", "reason": "控制板要等 Mouser parts，周五才能开工", "by": "user" },
-        { "at": "2026-11-22", "from": "2026-11-15", "to": "2026-11-24", "reason": "11/22 一周重排（开学前计划）", "by": "agent" },
-        { "at": "2026-11-23", "from": "2026-11-24", "to": "2026-11-27", "reason": "今天不想搞 SURF，等 Mouser 零件（11/23 发货，估计两三天到）", "by": "user" },
-        { "at": "2026-11-25", "from": "2026-11-27", "to": "2026-11-29", "reason": "要用 D3 的录像，Mouser 零件 UPS 周五 11/27 到，按到货日拆两段重排", "by": "agent" },
-        { "at": "2026-11-30", "from": "2026-11-29", "to": "2026-12-03", "reason": "11/30 整体重排：Yu She 邮件硬线从 12/4 改到 12/7（用户决定）", "by": "agent" }
-      ],
-      "focus": ["2026-12-03"]
     },
     {
       "id": "tk-surf-h1",
@@ -433,25 +336,6 @@
           "by": "agent"
         }
       ]
-    },
-    {
-      "id": "tk-c5y6",
-      "trackId": "surf-act",
-      "title": "采集准备（到货前）：D1 环境、D2 vision 部分、cluster 环境、async inference、tactile encoder 代码",
-      "start": "2026-11-26",
-      "end": "2026-12-01",
-      "focus": ["2026-12-01"],
-      "note": "11/25 从「采集」task 拆出来，不依赖 Mouser 零件",
-      "baseline": "2026-11-27",
-      "slips": [
-        {
-          "at": "2026-11-30",
-          "from": "2026-11-27",
-          "to": "2026-12-01",
-          "reason": "11/30 整体重排：Yu She 邮件硬线从 12/4 改到 12/7（用户决定）；D1/D2a 移到 Ubuntu 上机那天",
-          "by": "agent"
-        }
-      ]
     }
   ],
   "milestones": [
@@ -465,16 +349,11 @@
     },
     { "id": "ms-k3dq", "trackId": "surf-app", "title": "学生申请已开放（官网：11 月初）", "date": "2026-12-01", "done": true },
     { "id": "ms-eilq", "trackId": "surf-app", "title": "SURF Priority deadline（F-1 在美国读书走这条，rolling after）", "date": "2027-01-15", "hard": true },
-    { "id": "ms-tipo", "trackId": "school", "title": "Fall term 结束 / 秋冬之间放假", "date": "2026-11-23" },
-    { "id": "ms-j30v", "trackId": "school", "title": "Winter 开课", "date": "2026-11-30" },
-    { "id": "ms-22kz", "trackId": "school", "title": "Winter 选课截止 4pm", "date": "2026-12-02", "hard": true },
     { "id": "ms-8vzi", "trackId": "school", "title": "寒假开始（课后）", "date": "2026-12-18" },
     { "id": "ms-xhji", "trackId": "school", "title": "Winter 复课", "date": "2027-01-04" },
     { "id": "ms-4esk", "trackId": "csse416", "title": "Test 2", "date": "2026-11-03", "hard": true, "done": true },
     { "id": "ms-8m5x", "trackId": "csse232", "title": "Quiz 4（HW11、HW12）", "date": "2026-10-30", "hard": true, "done": true },
-    { "id": "ms-oh5e", "trackId": "csse232", "title": "Quiz 5（HW15、HW16）", "date": "2026-11-10", "hard": true },
     { "id": "ms-tzp8", "trackId": "ece551", "title": "Quiz 4", "date": "2026-11-02", "hard": true, "done": true },
-    { "id": "ms-1yfe", "trackId": "ece551", "title": "Quiz 5", "date": "2026-11-13", "hard": true },
     { "id": "ms-lup0", "trackId": "merl-sim", "title": "写 tutorial（约 30 分钟）", "date": "2026-10-30", "hard": true, "note": "原定 10/29 晚，用户推到周五", "done": true },
     { "id": "ms-j9ge", "trackId": "ece551", "title": "Project: Proposal", "date": "2026-10-30", "hard": true, "done": true },
     { "id": "ms-b2aw", "trackId": "ece551", "title": "Proj: Proposal Timing", "date": "2026-11-04", "hard": true, "done": true },
@@ -486,20 +365,14 @@
     { "id": "ms-3ftj", "trackId": "csse416", "title": "Sprint 2 Status Report（3pm）", "date": "2026-11-05", "hard": true, "done": true },
     { "id": "ms-sgb4", "trackId": "csse416", "title": "给其他组写 feedback（Moodle，自己不展示的那天）", "date": "2026-11-09", "hard": true, "done": true },
     { "id": "ms-2w5x", "trackId": "csse416", "title": "给其他组写 feedback（Moodle，自己不展示的那天）", "date": "2026-11-10", "hard": true, "done": true },
-    { "id": "ms-y1zf", "trackId": "csse416", "title": "Final Project：code、slides、reflections", "date": "2026-11-13", "hard": true },
     { "id": "ms-ukfz", "trackId": "csse232", "title": "HW15", "date": "2026-10-30", "hard": true, "done": true },
     { "id": "ms-vta4", "trackId": "csse232", "title": "Practical8", "date": "2026-11-05", "hard": true, "done": true },
     { "id": "ms-rlmi", "trackId": "csse232", "title": "HW16", "date": "2026-11-06", "hard": true, "done": true },
-    { "id": "ms-hevv", "trackId": "csse232", "title": "Practical9", "date": "2026-11-12", "hard": true },
-    { "id": "ms-hwsp", "trackId": "csse232", "title": "CATME pipeline team eval", "date": "2026-11-16", "hard": true },
     { "id": "ms-hrbt", "trackId": "ece551", "title": "Hw 7", "date": "2026-10-29", "hard": true, "done": true },
     { "id": "ms-qpzm", "trackId": "ece551", "title": "Hw 8", "date": "2026-11-05", "hard": true, "done": true },
-    { "id": "ms-vbls", "trackId": "ece551", "title": "Hw 9", "date": "2026-11-12", "hard": true },
     { "id": "ms-e8fj", "trackId": "ece497", "title": "Exam 2", "date": "2026-11-09", "hard": true, "done": true },
     { "id": "ms-3o7t", "trackId": "surf-hw", "title": "Mouser parts 到货（FH12、595、4067、电阻）", "date": "2026-11-13", "done": true },
     { "id": "ms-4yh4", "trackId": "edge-ai", "title": "Homework 4（11:59 PM）", "date": "2026-11-11", "hard": true, "done": true },
-    { "id": "ms-kdoh", "trackId": "edge-ai", "title": "Image Classification Using CNN（11:59 PM）", "date": "2026-11-15", "hard": true },
-    { "id": "ms-poba", "trackId": "surf-bay", "title": "M1 完成", "date": "2026-12-03" },
     { "id": "ms-mofj", "trackId": "surf-act", "title": "M2 完成（stretch）", "date": "2026-12-06" },
     {
       "id": "ms-yrb4",
@@ -797,28 +670,17 @@
     }
   ],
   "todos": [
-    {
-      "id": "td-747s",
-      "title": "Sprint 1 Meeting",
-      "date": "2026-10-31",
-      "trackId": "csse416",
-      "taskId": "tk-416-final",
-      "done": true,
-      "doneAt": "2026-10-31",
-      "origDate": "2026-10-30"
-    },
+    { "id": "td-747s", "title": "Sprint 1 Meeting", "date": "2026-10-31", "trackId": "csse416", "done": true, "doneAt": "2026-10-31", "origDate": "2026-10-30" },
     { "id": "td-1hyw", "title": "Test 2 复习", "date": "2026-11-02", "trackId": "csse416", "done": true, "doneAt": "2026-11-02" },
     {
       "id": "td-naxf",
       "title": "Sprint 2 System Demo + Meeting",
       "date": "2026-11-09",
       "trackId": "csse416",
-      "taskId": "tk-416-final",
       "done": true,
       "doneAt": "2026-11-09",
       "origDate": "2026-11-06"
     },
-    { "id": "td-nn32", "title": "Wrap up（必须出勤）", "date": "2026-11-13", "trackId": "csse232" },
     { "id": "td-ue7m", "title": "Practical 10 Pipeline Design Presentation（期末周，日期待定）", "trackId": "csse232" },
     { "id": "td-p7w1", "title": "手丢球测试：确认不卡，看同一位置的落点散布", "trackId": "so101", "taskId": "tk-so-b", "est": 240 },
     { "id": "td-ouiv", "title": "计分电路：每槽红外对射 + ESP32 + serial", "trackId": "so101", "taskId": "tk-so-b", "est": 480 },
@@ -852,11 +714,11 @@
       "origDate": "2026-10-29"
     },
     { "id": "td-gnnl", "title": "Final Exam（期末周，日期待定）", "trackId": "ece551" },
-    { "id": "td-1yew", "title": "Proj: Paper and Pres（期末周，日期待定）", "trackId": "ece551", "taskId": "tk-551-proj" },
-    { "id": "td-fkq0", "title": "arm j：最后组装", "trackId": "merl-arm", "taskId": "tk-arm-build" },
-    { "id": "td-68hz", "title": "arm k：电控", "trackId": "merl-arm", "taskId": "tk-arm-build" },
-    { "id": "td-lwax", "title": "arm l：从头做", "trackId": "merl-arm", "taskId": "tk-arm-build" },
-    { "id": "td-e104", "title": "arm m：从头做", "trackId": "merl-arm", "taskId": "tk-arm-build" },
+    { "id": "td-1yew", "title": "Proj: Paper and Pres（期末周，日期待定）", "trackId": "ece551" },
+    { "id": "td-fkq0", "title": "arm j：最后组装", "trackId": "merl-arm" },
+    { "id": "td-68hz", "title": "arm k：电控", "trackId": "merl-arm" },
+    { "id": "td-lwax", "title": "arm l：从头做", "trackId": "merl-arm" },
+    { "id": "td-e104", "title": "arm m：从头做", "trackId": "merl-arm" },
     {
       "id": "td-ozkm",
       "title": "让 Charles 换 arm h 的 elbow servo",
@@ -881,32 +743,22 @@
       "id": "td-05gi",
       "title": "找 arm 用的合适 size 螺丝",
       "date": "2026-11-11",
-      "taskId": "tk-arm-build",
       "done": true,
       "doneAt": "2026-11-11",
-      "origDate": "2026-11-10"
+      "origDate": "2026-11-10",
+      "trackId": "merl-arm"
     },
-    { "id": "td-ufs6", "title": "让 Codex 批作业", "date": "2026-11-10" },
     { "id": "td-5mnf", "title": "Mouser 补订 FH12（已下单，到货作备件；直焊 FPC 能用就不换）", "trackId": "surf-hw", "done": true, "doneAt": "2026-11-22" },
-    { "id": "td-oum6", "title": "D1 采集环境：固定相机、标定 leader/follower、摆场景", "date": "2026-12-01", "taskId": "tk-c5y6" },
-    { "id": "td-o05y", "title": "D2a 录制脚本 vision 部分：LeRobot record 跑通，tactile 留接口", "date": "2026-12-01", "taskId": "tk-c5y6" },
-    { "id": "td-lhsq", "title": "D3 采 50 条 demo", "date": "2026-12-02", "taskId": "tk-surf-demo" },
-    { "id": "td-8c7j", "title": "提交 SmolVLA vision-only 训练（只用分到的 GPU）", "date": "2026-12-02", "taskId": "tk-surf-base" },
-    { "id": "td-ltu6", "title": "baseline eval 20 次，记 success rate", "date": "2026-12-04", "taskId": "tk-surf-base" },
     {
       "id": "td-iqcp",
       "title": "P2 cluster lerobot 环境装 smolvla extras",
       "date": "2026-11-30",
-      "taskId": "tk-c5y6",
       "done": true,
       "doneAt": "2026-11-30",
-      "origDate": "2026-11-26"
+      "origDate": "2026-11-26",
+      "trackId": "surf-act"
     },
-    { "id": "td-tzen", "title": "P3 写 tactile encoder + gating", "date": "2026-12-05", "taskId": "tk-c5y6" },
-    { "id": "td-vqn4", "title": "P4 训 binary gate 版和 soft gate 版", "date": "2026-12-05", "taskId": "tk-surf-m2" },
     { "id": "td-02ea", "title": "P5 两版各 eval 20 次", "date": "2026-12-06", "taskId": "tk-surf-m2" },
-    { "id": "td-gd9g", "title": "配 async inference（baseline eval 要用）", "date": "2026-12-03", "taskId": "tk-c5y6" },
-    { "id": "td-oaeo", "title": "D2b tactile 对齐：录 2 条回放，确认和相机同步", "date": "2026-12-01", "taskId": "tk-surf-demo" },
     { "id": "td-343-ps4", "title": "Problem Set 4 起发布后从 Gradescope 补 ddl", "trackId": "ece343" },
     { "id": "td-320-final", "title": "Final Exam（期末周，日期待定）", "trackId": "ece320" },
     { "id": "td-320-moodle", "title": "ECE320 标了（推断）的截止以 Moodle 为准，有变动再改", "trackId": "ece320" },
