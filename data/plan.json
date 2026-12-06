@@ -25,7 +25,8 @@
     { "id": "merl-sim", "name": "MERL · Simulation", "color": "#c026d3", "group": "MERL" },
     { "id": "ece497", "name": "课程 · ECE497 ECG DNN", "color": "#0ea5e9", "group": "课程" },
     { "id": "so101", "name": "SO101&VLA", "color": "#f59e0b", "group": "Personal" },
-    { "id": "edge-ai", "name": "课程 · Edge AI Computing", "color": "#0d9488", "group": "课程" }
+    { "id": "edge-ai", "name": "课程 · Edge AI Computing", "color": "#0d9488", "group": "课程" },
+    { "id": "ece343", "name": "课程 · ECE343 EM", "color": "#ea580c", "group": "课程" }
   ],
   "tasks": [
     {
@@ -505,7 +506,31 @@
       "hard": true,
       "note": "11/30 用户决定从 12/4 改到 12/7（多一个周末）"
     },
-    { "id": "ms-itjh", "trackId": "surf-hw", "title": "Mouser 零件到货（UPS，周五）", "date": "2026-11-27", "done": true }
+    { "id": "ms-itjh", "trackId": "surf-hw", "title": "Mouser 零件到货（UPS，周五）", "date": "2026-11-27", "done": true },
+    { "id": "ms-343-ps1", "trackId": "ece343", "title": "Problem Set 1", "date": "2026-12-08", "hard": true },
+    { "id": "ms-343-ps2", "trackId": "ece343", "title": "Problem Set 2", "date": "2026-12-15", "hard": true },
+    {
+      "id": "ms-343-lab1",
+      "trackId": "ece343",
+      "title": "Lab 1 Capacitance Simulation with CST",
+      "date": "2026-12-16",
+      "note": "lab 时段（周三）课内，对应 Gradescope 的 Capacitance Modeling with CST"
+    },
+    { "id": "ms-343-cst", "trackId": "ece343", "title": "Capacitance Modeling with CST", "date": "2026-12-17", "hard": true },
+    { "id": "ms-343-ps3", "trackId": "ece343", "title": "Problem Set 3", "date": "2026-12-21", "hard": true, "note": "寒假期间截止" },
+    { "id": "ms-343-ex1", "trackId": "ece343", "title": "Exam 1", "date": "2027-01-06", "hard": true, "note": "lab 时段（周三）课内考试，准备落在前一两天" },
+    { "id": "ms-343-lab-q3d", "trackId": "ece343", "title": "Lab: Per Unit Length Calculations (Ansys Q3D)", "date": "2027-01-20", "note": "lab 时段（周三）课内" },
+    {
+      "id": "ms-343-lab-nexxim",
+      "trackId": "ece343",
+      "title": "Lab: Transmission Line Simulation (Ansys Nexxim)",
+      "date": "2027-01-27",
+      "note": "lab 时段（周三）课内"
+    },
+    { "id": "ms-343-ex2", "trackId": "ece343", "title": "Exam 2", "date": "2027-02-03", "hard": true, "note": "lab 时段（周三）课内考试，准备落在前一两天" },
+    { "id": "ms-343-lab-par", "trackId": "ece343", "title": "Lab: Layout Parasitics with CST", "date": "2027-02-10", "note": "lab 时段（周三）课内" },
+    { "id": "ms-343-lab-vna", "trackId": "ece343", "title": "Lab: VNA Measurement of Capacitors", "date": "2027-02-17", "note": "lab 时段（周三）课内" },
+    { "id": "ms-343-review", "trackId": "ece343", "title": "最后一课 Course Review", "date": "2027-02-19" }
   ],
   "todos": [
     {
@@ -617,7 +642,8 @@
     { "id": "td-vqn4", "title": "P4 训 binary gate 版和 soft gate 版", "date": "2026-12-05", "taskId": "tk-surf-m2" },
     { "id": "td-02ea", "title": "P5 两版各 eval 20 次", "date": "2026-12-06", "taskId": "tk-surf-m2" },
     { "id": "td-gd9g", "title": "配 async inference（baseline eval 要用）", "date": "2026-12-03", "taskId": "tk-c5y6" },
-    { "id": "td-oaeo", "title": "D2b tactile 对齐：录 2 条回放，确认和相机同步", "date": "2026-12-01", "taskId": "tk-surf-demo" }
+    { "id": "td-oaeo", "title": "D2b tactile 对齐：录 2 条回放，确认和相机同步", "date": "2026-12-01", "taskId": "tk-surf-demo" },
+    { "id": "td-343-ps4", "title": "Problem Set 4 起发布后从 Gradescope 补 ddl", "trackId": "ece343" }
   ],
   "blocks": [
     {
