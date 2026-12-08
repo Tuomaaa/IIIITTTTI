@@ -9,7 +9,7 @@
     "maxParallel": 4,
     "staleAfterDays": 3,
     "maxPushDays": 2,
-    "updatedAt": "2026-12-08T02:36:23.421Z"
+    "updatedAt": "2026-12-08T15:51:29.870Z"
   },
   "tracks": [
     { "id": "surf-hw", "name": "SURF · 硬件", "color": "#b8692f", "group": "SURF" },
@@ -431,7 +431,15 @@
     { "id": "ms-343-lab-par", "trackId": "ece343", "title": "Lab: Layout Parasitics with CST", "date": "2027-02-10", "note": "lab 时段（周三）课内" },
     { "id": "ms-343-lab-vna", "trackId": "ece343", "title": "Lab: VNA Measurement of Capacitors", "date": "2027-02-17", "note": "lab 时段（周三）课内" },
     { "id": "ms-343-review", "trackId": "ece343", "title": "最后一课 Course Review", "date": "2027-02-19" },
-    { "id": "ms-320-pre2", "trackId": "ece320", "title": "Prelab 02", "date": "2026-12-07", "hard": true, "note": "11:59 PM；Gmail 里没看到提交确认，交过了就直接勾掉" },
+    {
+      "id": "ms-320-pre2",
+      "trackId": "ece320",
+      "title": "Prelab 02",
+      "date": "2026-12-07",
+      "hard": true,
+      "note": "11:59 PM；Gmail 里没看到提交确认，交过了就直接勾掉",
+      "done": true
+    },
     {
       "id": "ms-320-lab1",
       "trackId": "ece320",
@@ -699,6 +707,14 @@
       "date": "2026-12-15",
       "hard": true,
       "note": "12/15 5:30 PM 东部时间（MT 3:30 PM）；Sherri 12/7 已发确认邮件"
+    },
+    {
+      "id": "ms-5sfx",
+      "trackId": "jobs",
+      "title": "N1 AI School 二面",
+      "date": "2026-12-10",
+      "hard": true,
+      "note": "12/10 周四 7:30-8:00 AM 东部时间（北京时间 20:30-21:00）"
     }
   ],
   "todos": [
@@ -845,6 +861,15 @@
     { "id": "bk-78v5", "date": "2026-11-15", "start": "19:00", "end": "22:30", "title": "复习 Practical 10", "trackId": "csse232", "kind": "focus" },
     { "id": "bk-wftg", "date": "2026-12-02", "start": "18:00", "end": "18:30", "title": "MxV Rail phone screen（等 Sherri 确认时间）", "kind": "event" },
     { "id": "bk-wjyc", "date": "2026-11-23", "start": "14:30", "end": "15:30", "title": "Schreiber Foods interview", "kind": "event" },
-    { "id": "bk-bmak", "date": "2026-12-15", "start": "17:30", "end": "18:30", "title": "MxV Rail 二面（Teams，MT 3:30 PM）", "trackId": "jobs", "kind": "event" }
+    { "id": "bk-bmak", "date": "2026-12-15", "start": "17:30", "end": "18:30", "title": "MxV Rail 二面（Teams，MT 3:30 PM）", "trackId": "jobs", "kind": "event" },
+    {
+      "id": "bk-z9b6",
+      "date": "2026-12-10",
+      "start": "07:30",
+      "end": "08:00",
+      "title": "N1 AI School 二面（北京时间 20:30-21:00）",
+      "trackId": "jobs",
+      "kind": "event"
+    }
   ]
 }
