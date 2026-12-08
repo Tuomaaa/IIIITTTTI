@@ -9,7 +9,7 @@
     "maxParallel": 4,
     "staleAfterDays": 3,
     "maxPushDays": 2,
-    "updatedAt": "2026-12-06T01:11:55.078Z"
+    "updatedAt": "2026-12-08T02:36:23.421Z"
   },
   "tracks": [
     { "id": "surf-hw", "name": "SURF · 硬件", "color": "#b8692f", "group": "SURF" },
@@ -29,7 +29,8 @@
     { "id": "ece343", "name": "课程 · ECE343 EM", "color": "#ea580c", "group": "课程" },
     { "id": "ece320", "name": "课程 · ECE320 Control", "color": "#2563eb", "group": "课程" },
     { "id": "ece332", "name": "课程 · ECE332 Comp Arch", "color": "#9333ea", "group": "课程" },
-    { "id": "csse461", "name": "课程 · CSSE461 CV", "color": "#16a34a", "group": "课程" }
+    { "id": "csse461", "name": "课程 · CSSE461 CV", "color": "#16a34a", "group": "课程" },
+    { "id": "jobs", "name": "求职", "color": "#0891b2", "group": "求职" }
   ],
   "tasks": [
     {
@@ -123,7 +124,10 @@
         { "at": "2026-11-10", "from": "2026-11-15", "to": "2026-11-16", "reason": "控制板要等 Mouser parts，周五才能开工", "by": "user" }
       ],
       "note": "不再用简易传感器测，改等 FPC 到货后再测；到货后再排 focus",
-      "parked": true
+      "parked": true,
+      "done": true,
+      "doneAt": "2026-12-07",
+      "progress": 1
     },
     {
       "id": "tk-surf-stage3",
@@ -153,7 +157,10 @@
       "baseline": "2026-11-14",
       "slips": [{ "at": "2026-11-05", "from": "2026-11-14", "to": "2026-11-16", "reason": "等jlc", "by": "user" }],
       "focus": ["2026-11-15", "2026-11-16"],
-      "parked": true
+      "parked": true,
+      "done": true,
+      "doneAt": "2026-12-07",
+      "progress": 1
     },
     {
       "id": "tk-surf-watch",
@@ -185,7 +192,10 @@
         },
         { "at": "2026-11-30", "from": "2026-12-01", "to": "2026-12-07", "reason": "11/30 整体重排：Yu She 邮件硬线从 12/4 改到 12/7（用户决定）", "by": "agent" }
       ],
-      "focus": ["2026-12-06", "2026-12-07"]
+      "focus": ["2026-12-06", "2026-12-07"],
+      "done": true,
+      "doneAt": "2026-12-07",
+      "progress": 1
     },
     {
       "id": "tk-surf-recs",
@@ -195,7 +205,10 @@
       "end": "2026-12-07",
       "note": "推荐人：Dr. Berry（CLAUDE.md）。上传链接要提交申请后才发；官网建议留 2-3 周；12/7 前开口",
       "baseline": "2026-11-25",
-      "slips": [{ "at": "2026-11-22", "from": "2026-11-25", "to": "2026-12-07", "reason": "开学后再联系；官网建议给推荐人留 2-3 周", "by": "agent" }]
+      "slips": [{ "at": "2026-11-22", "from": "2026-11-25", "to": "2026-12-07", "reason": "开学后再联系；官网建议给推荐人留 2-3 周", "by": "agent" }],
+      "done": true,
+      "doneAt": "2026-12-07",
+      "progress": 1
     },
     {
       "id": "tk-surf-facpost",
@@ -301,7 +314,10 @@
         { "at": "2026-11-23", "from": "2026-11-25", "to": "2026-11-28", "reason": "今天不想搞 SURF，等 Mouser 零件（11/23 发货，估计两三天到）；训练要用 D3 的 demo", "by": "user" },
         { "at": "2026-11-25", "from": "2026-11-28", "to": "2026-11-30", "reason": "训练要用 D3 的 demo，Mouser 零件 UPS 周五 11/27 到，按到货日拆两段重排", "by": "agent" },
         { "at": "2026-11-30", "from": "2026-11-30", "to": "2026-12-06", "reason": "11/30 整体重排：Yu She 邮件硬线从 12/4 改到 12/7（用户决定）", "by": "agent" }
-      ]
+      ],
+      "done": true,
+      "doneAt": "2026-12-07",
+      "progress": 1
     },
     {
       "id": "tk-surf-p1",
@@ -315,7 +331,10 @@
         { "at": "2026-11-23", "from": "2026-11-25", "to": "2026-11-28", "reason": "今天不想搞 SURF，等 Mouser 零件（11/23 发货，估计两三天到）", "by": "user" },
         { "at": "2026-11-25", "from": "2026-11-28", "to": "2026-11-29", "reason": "Mouser 零件 UPS 周五 11/27 到，按到货日拆两段重排", "by": "agent" },
         { "at": "2026-11-30", "from": "2026-11-29", "to": "2026-12-06", "reason": "11/30 整体重排：Yu She 邮件硬线从 12/4 改到 12/7（用户决定）；只给 M2 用，跟 M2 一起做", "by": "agent" }
-      ]
+      ],
+      "done": true,
+      "doneAt": "2026-12-07",
+      "progress": 1
     },
     {
       "id": "tk-surf-m2",
@@ -335,7 +354,10 @@
           "reason": "11/30 整体重排：Yu She 邮件硬线从 12/4 改到 12/7（用户决定）；stretch，排在 eval 之后",
           "by": "agent"
         }
-      ]
+      ],
+      "done": true,
+      "doneAt": "2026-12-07",
+      "progress": 1
     }
   ],
   "milestones": [
@@ -345,7 +367,8 @@
       "trackId": "surf-out",
       "title": "给 Yu She 发邮件",
       "date": "2026-12-07",
-      "note": "Purdue 感恩节假 11/25-28，11/30 复课；最佳窗口 11/30-12/11（12/14-19 期末）"
+      "note": "Purdue 感恩节假 11/25-28，11/30 复课；最佳窗口 11/30-12/11（12/14-19 期末）",
+      "done": true
     },
     { "id": "ms-k3dq", "trackId": "surf-app", "title": "学生申请已开放（官网：11 月初）", "date": "2026-12-01", "done": true },
     { "id": "ms-eilq", "trackId": "surf-app", "title": "SURF Priority deadline（F-1 在美国读书走这条，rolling after）", "date": "2027-01-15", "hard": true },
@@ -373,14 +396,15 @@
     { "id": "ms-e8fj", "trackId": "ece497", "title": "Exam 2", "date": "2026-11-09", "hard": true, "done": true },
     { "id": "ms-3o7t", "trackId": "surf-hw", "title": "Mouser parts 到货（FH12、595、4067、电阻）", "date": "2026-11-13", "done": true },
     { "id": "ms-4yh4", "trackId": "edge-ai", "title": "Homework 4（11:59 PM）", "date": "2026-11-11", "hard": true, "done": true },
-    { "id": "ms-mofj", "trackId": "surf-act", "title": "M2 完成（stretch）", "date": "2026-12-06" },
+    { "id": "ms-mofj", "trackId": "surf-act", "title": "M2 完成（stretch）", "date": "2026-12-06", "done": true },
     {
       "id": "ms-yrb4",
       "trackId": "surf-out",
       "title": "Yu She 邮件时间 deadline：不管 M2 做没做完都发",
       "date": "2026-12-07",
       "hard": true,
-      "note": "11/30 用户决定从 12/4 改到 12/7（多一个周末）"
+      "note": "11/30 用户决定从 12/4 改到 12/7（多一个周末）",
+      "done": true
     },
     { "id": "ms-itjh", "trackId": "surf-hw", "title": "Mouser 零件到货（UPS，周五）", "date": "2026-11-27", "done": true },
     { "id": "ms-343-ps1", "trackId": "ece343", "title": "Problem Set 1", "date": "2026-12-08", "hard": true },
@@ -667,6 +691,14 @@
       "date": "2027-02-18",
       "hard": true,
       "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准；最后一周，可能没有，待确认"
+    },
+    {
+      "id": "ms-64vy",
+      "trackId": "jobs",
+      "title": "MxV Rail 二面（Teams 视频技术面，60 分钟）",
+      "date": "2026-12-15",
+      "hard": true,
+      "note": "12/15 5:30 PM 东部时间（MT 3:30 PM）；Sherri 12/7 已发确认邮件"
     }
   ],
   "todos": [
@@ -758,7 +790,15 @@
       "origDate": "2026-11-26",
       "trackId": "surf-act"
     },
-    { "id": "td-02ea", "title": "P5 两版各 eval 20 次", "date": "2026-12-06", "taskId": "tk-surf-m2" },
+    {
+      "id": "td-02ea",
+      "title": "P5 两版各 eval 20 次",
+      "date": "2026-12-07",
+      "taskId": "tk-surf-m2",
+      "done": true,
+      "doneAt": "2026-12-07",
+      "origDate": "2026-12-06"
+    },
     { "id": "td-343-ps4", "title": "Problem Set 4 起发布后从 Gradescope 补 ddl", "trackId": "ece343" },
     { "id": "td-320-final", "title": "Final Exam（期末周，日期待定）", "trackId": "ece320" },
     { "id": "td-320-moodle", "title": "ECE320 标了（推断）的截止以 Moodle 为准，有变动再改", "trackId": "ece320" },
@@ -804,6 +844,7 @@
     { "id": "bk-phpo", "date": "2026-11-15", "start": "10:00", "end": "17:00", "title": "复习 pipeline", "trackId": "csse232", "kind": "focus" },
     { "id": "bk-78v5", "date": "2026-11-15", "start": "19:00", "end": "22:30", "title": "复习 Practical 10", "trackId": "csse232", "kind": "focus" },
     { "id": "bk-wftg", "date": "2026-12-02", "start": "18:00", "end": "18:30", "title": "MxV Rail phone screen（等 Sherri 确认时间）", "kind": "event" },
-    { "id": "bk-wjyc", "date": "2026-11-23", "start": "14:30", "end": "15:30", "title": "Schreiber Foods interview", "kind": "event" }
+    { "id": "bk-wjyc", "date": "2026-11-23", "start": "14:30", "end": "15:30", "title": "Schreiber Foods interview", "kind": "event" },
+    { "id": "bk-bmak", "date": "2026-12-15", "start": "17:30", "end": "18:30", "title": "MxV Rail 二面（Teams，MT 3:30 PM）", "trackId": "jobs", "kind": "event" }
   ]
 }
