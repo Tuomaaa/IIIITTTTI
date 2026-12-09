@@ -9,7 +9,7 @@
     "maxParallel": 4,
     "staleAfterDays": 3,
     "maxPushDays": 2,
-    "updatedAt": "2026-12-09T04:10:28.615Z"
+    "updatedAt": "2026-12-09T04:12:32.924Z"
   },
   "tracks": [
     { "id": "surf-hw", "name": "SURF · 硬件", "color": "#b8692f", "group": "SURF" },
@@ -467,7 +467,7 @@
     { "id": "ms-320-lab7x", "trackId": "ece320", "title": "Lab 7: Modeling of a Tilt Table", "date": "2027-01-27", "note": "周三 lab" },
     { "id": "ms-320-lab8x", "trackId": "ece320", "title": "Lab 8: Modern Control of a Tilt Table", "date": "2027-02-03", "note": "周三 lab" },
     { "id": "ms-320-lab9x", "trackId": "ece320", "title": "Lab 9: Simulink, PI-D and I-PD", "date": "2027-02-10", "note": "周三 lab" },
-    { "id": "ms-332-hw1", "trackId": "ece332", "title": "HW #1", "date": "2026-12-07", "hard": true },
+    { "id": "ms-332-hw1", "trackId": "ece332", "title": "HW #1", "date": "2026-12-07", "hard": true, "done": true },
     { "id": "ms-332-memo2", "trackId": "ece332", "title": "Memo #2", "date": "2026-12-09", "hard": true },
     { "id": "ms-332-topics", "trackId": "ece332", "title": "Project Topics", "date": "2026-12-10", "hard": true },
     { "id": "ms-332-hw2", "trackId": "ece332", "title": "HW #2", "date": "2026-12-14", "hard": true },
