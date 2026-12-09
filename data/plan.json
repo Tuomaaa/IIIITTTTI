@@ -9,7 +9,7 @@
     "maxParallel": 4,
     "staleAfterDays": 3,
     "maxPushDays": 2,
-    "updatedAt": "2026-12-09T04:12:32.924Z"
+    "updatedAt": "2026-12-09T15:47:07.255Z"
   },
   "tracks": [
     { "id": "surf-hw", "name": "SURF · 硬件", "color": "#b8692f", "group": "SURF" },
@@ -408,7 +408,7 @@
       "done": true
     },
     { "id": "ms-itjh", "trackId": "surf-hw", "title": "Mouser 零件到货（UPS，周五）", "date": "2026-11-27", "done": true },
-    { "id": "ms-343-ps1", "trackId": "ece343", "title": "Problem Set 1", "date": "2026-12-08", "hard": true },
+    { "id": "ms-343-ps1", "trackId": "ece343", "title": "Problem Set 1", "date": "2026-12-08", "hard": true, "done": true },
     { "id": "ms-343-ps2", "trackId": "ece343", "title": "Problem Set 2", "date": "2026-12-15", "hard": true },
     {
       "id": "ms-343-lab1",
@@ -447,7 +447,8 @@
       "title": "Lab Assignment 01（verification sheet）",
       "date": "2026-12-08",
       "hard": true,
-      "note": "5:00 PM；Gmail 里没看到提交确认，交过了就直接勾掉"
+      "note": "5:00 PM；Gmail 里没看到提交确认，交过了就直接勾掉",
+      "done": true
     },
     { "id": "ms-320-ps2", "trackId": "ece320", "title": "Problem Set 02", "date": "2026-12-10", "hard": true, "note": "11:59 PM；problem 5 要等周一 12/7 的 lecture" },
     { "id": "ms-320-q2", "trackId": "ece320", "title": "Quiz 2", "date": "2026-12-11", "hard": true, "note": "Moodle 1:00 PM，准备落在前一天" },
@@ -484,7 +485,7 @@
     { "id": "ms-332-draft", "trackId": "ece332", "title": "First Draft（课上 peer review）", "date": "2027-01-24", "hard": true, "note": "课上互评，稿子要在这之前写好" },
     { "id": "ms-332-ex1", "trackId": "ece332", "title": "Exam #1", "date": "2027-01-08", "hard": true, "note": "课内考试，准备落在前一两天（1/7 课上 review）" },
     { "id": "ms-332-ex2", "trackId": "ece332", "title": "Exam #2", "date": "2027-02-05", "hard": true, "note": "课内考试，准备落在前一两天（2/4 课上 review）" },
-    { "id": "ms-461-hw1", "trackId": "csse461", "title": "hw1", "date": "2026-12-08", "hard": true },
+    { "id": "ms-461-hw1", "trackId": "csse461", "title": "hw1", "date": "2026-12-08", "hard": true, "done": true },
     { "id": "ms-461-hw2", "trackId": "csse461", "title": "hw2", "date": "2026-12-14", "hard": true },
     { "id": "ms-461-sfm", "trackId": "csse461", "title": "sfmLab", "date": "2026-12-15", "hard": true },
     { "id": "ms-461-hw3", "trackId": "csse461", "title": "hw3", "date": "2026-12-18", "hard": true },
