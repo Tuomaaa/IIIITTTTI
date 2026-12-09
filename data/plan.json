@@ -9,7 +9,7 @@
     "maxParallel": 4,
     "staleAfterDays": 3,
     "maxPushDays": 2,
-    "updatedAt": "2026-12-08T15:51:29.870Z"
+    "updatedAt": "2026-12-09T00:47:54.334Z"
   },
   "tracks": [
     { "id": "surf-hw", "name": "SURF · 硬件", "color": "#b8692f", "group": "SURF" },
@@ -135,7 +135,8 @@
       "title": "阶段 3：FPC 重采 demo，tactile ACT、soft gate、事件触发重推理",
       "start": "2026-11-16",
       "end": "2027-01-15",
-      "note": "估计；不影响发邮件，邮件里写成正在做"
+      "note": "估计；不影响发邮件，邮件里写成正在做",
+      "parked": true
     },
     {
       "id": "tk-surf-likeli",
