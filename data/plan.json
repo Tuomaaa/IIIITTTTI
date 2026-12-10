@@ -9,7 +9,7 @@
     "maxParallel": 4,
     "staleAfterDays": 3,
     "maxPushDays": 2,
-    "updatedAt": "2026-12-10T13:40:23.734Z"
+    "updatedAt": "2026-12-10T19:42:14.238Z"
   },
   "tracks": [
     { "id": "surf-hw", "name": "SURF · 硬件", "color": "#b8692f", "group": "SURF" },
@@ -477,7 +477,7 @@
     { "id": "ms-320-lab9x", "trackId": "ece320", "title": "Lab 9: Simulink, PI-D and I-PD", "date": "2027-02-10", "note": "周三 lab" },
     { "id": "ms-332-hw1", "trackId": "ece332", "title": "HW #1", "date": "2026-12-07", "hard": true, "done": true },
     { "id": "ms-332-memo2", "trackId": "ece332", "title": "Memo #2", "date": "2026-12-09", "hard": true, "done": true },
-    { "id": "ms-332-topics", "trackId": "ece332", "title": "Project Topics", "date": "2026-12-10", "hard": true },
+    { "id": "ms-332-topics", "trackId": "ece332", "title": "Project Topics", "date": "2026-12-10", "hard": true, "done": true },
     { "id": "ms-332-hw2", "trackId": "ece332", "title": "HW #2", "date": "2026-12-14", "hard": true },
     { "id": "ms-332-memo3", "trackId": "ece332", "title": "Memo #3", "date": "2026-12-16", "hard": true },
     { "id": "ms-332-topic", "trackId": "ece332", "title": "Topic Choice", "date": "2026-12-17", "hard": true },
