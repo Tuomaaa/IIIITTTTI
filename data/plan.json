@@ -9,7 +9,7 @@
     "maxParallel": 4,
     "staleAfterDays": 3,
     "maxPushDays": 2,
-    "updatedAt": "2026-12-11T13:38:37.674Z"
+    "updatedAt": "2026-12-11T19:44:25.046Z"
   },
   "tracks": [
     { "id": "surf-hw", "name": "SURF · 硬件", "color": "#b8692f", "group": "SURF" },
@@ -459,7 +459,7 @@
       "note": "11:59 PM；problem 5 要等周一 12/7 的 lecture",
       "done": true
     },
-    { "id": "ms-320-q2", "trackId": "ece320", "title": "Quiz 2", "date": "2026-12-11", "hard": true, "note": "Moodle 1:00 PM，准备落在前一天" },
+    { "id": "ms-320-q2", "trackId": "ece320", "title": "Quiz 2", "date": "2026-12-11", "hard": true, "note": "Moodle 1:00 PM，准备落在前一天", "done": true },
     { "id": "ms-320-q3", "trackId": "ece320", "title": "Quiz 3", "date": "2026-12-18", "hard": true, "note": "准备落在前一天" },
     { "id": "ms-320-q4", "trackId": "ece320", "title": "Quiz 4", "date": "2027-01-08", "hard": true, "note": "准备落在前一天" },
     { "id": "ms-320-q5", "trackId": "ece320", "title": "Quiz 5", "date": "2027-01-22", "hard": true, "note": "准备落在前一天" },
