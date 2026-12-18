@@ -9,7 +9,7 @@
     "maxParallel": 4,
     "staleAfterDays": 3,
     "maxPushDays": 2,
-    "updatedAt": "2026-12-11T19:44:25.046Z"
+    "updatedAt": "2026-12-18T13:38:54.693Z"
   },
   "tracks": [
     { "id": "surf-hw", "name": "SURF · 硬件", "color": "#b8692f", "group": "SURF" },
@@ -409,15 +409,16 @@
     },
     { "id": "ms-itjh", "trackId": "surf-hw", "title": "Mouser 零件到货（UPS，周五）", "date": "2026-11-27", "done": true },
     { "id": "ms-343-ps1", "trackId": "ece343", "title": "Problem Set 1", "date": "2026-12-08", "hard": true, "done": true },
-    { "id": "ms-343-ps2", "trackId": "ece343", "title": "Problem Set 2", "date": "2026-12-15", "hard": true },
+    { "id": "ms-343-ps2", "trackId": "ece343", "title": "Problem Set 2", "date": "2026-12-15", "hard": true, "done": true },
     {
       "id": "ms-343-lab1",
       "trackId": "ece343",
       "title": "Lab 1 Capacitance Simulation with CST",
       "date": "2026-12-16",
-      "note": "lab 时段（周三）课内，对应 Gradescope 的 Capacitance Modeling with CST"
+      "note": "lab 时段（周三）课内，对应 Gradescope 的 Capacitance Modeling with CST",
+      "done": true
     },
-    { "id": "ms-343-cst", "trackId": "ece343", "title": "Capacitance Modeling with CST", "date": "2026-12-17", "hard": true },
+    { "id": "ms-343-cst", "trackId": "ece343", "title": "Capacitance Modeling with CST", "date": "2026-12-17", "hard": true, "done": true },
     { "id": "ms-343-ps3", "trackId": "ece343", "title": "Problem Set 3", "date": "2026-12-21", "hard": true, "note": "寒假期间截止" },
     { "id": "ms-343-ex1", "trackId": "ece343", "title": "Exam 1", "date": "2027-01-06", "hard": true, "note": "lab 时段（周三）课内考试，准备落在前一两天" },
     { "id": "ms-343-lab-q3d", "trackId": "ece343", "title": "Lab: Per Unit Length Calculations (Ansys Q3D)", "date": "2027-01-20", "note": "lab 时段（周三）课内" },
@@ -476,7 +477,14 @@
       "note": "周三 lab",
       "done": true
     },
-    { "id": "ms-320-lab3x", "trackId": "ece320", "title": "Lab 3: Filtering and Proportional Control of a Wheel", "date": "2026-12-16", "note": "周三 lab" },
+    {
+      "id": "ms-320-lab3x",
+      "trackId": "ece320",
+      "title": "Lab 3: Filtering and Proportional Control of a Wheel",
+      "date": "2026-12-16",
+      "note": "周三 lab",
+      "done": true
+    },
     { "id": "ms-320-lab4x", "trackId": "ece320", "title": "Lab 4: Modeling and Model Matching", "date": "2027-01-06", "note": "周三 lab" },
     { "id": "ms-320-lab5x", "trackId": "ece320", "title": "Lab 5: PID Control of a Wheel", "date": "2027-01-13", "note": "周三 lab" },
     { "id": "ms-320-lab6x", "trackId": "ece320", "title": "Lab 6: Classical Control of a Tilt Table", "date": "2027-01-20", "note": "周三 lab" },
@@ -486,9 +494,9 @@
     { "id": "ms-332-hw1", "trackId": "ece332", "title": "HW #1", "date": "2026-12-07", "hard": true, "done": true },
     { "id": "ms-332-memo2", "trackId": "ece332", "title": "Memo #2", "date": "2026-12-09", "hard": true, "done": true },
     { "id": "ms-332-topics", "trackId": "ece332", "title": "Project Topics", "date": "2026-12-10", "hard": true, "done": true },
-    { "id": "ms-332-hw2", "trackId": "ece332", "title": "HW #2", "date": "2026-12-14", "hard": true },
-    { "id": "ms-332-memo3", "trackId": "ece332", "title": "Memo #3", "date": "2026-12-16", "hard": true },
-    { "id": "ms-332-topic", "trackId": "ece332", "title": "Topic Choice", "date": "2026-12-17", "hard": true },
+    { "id": "ms-332-hw2", "trackId": "ece332", "title": "HW #2", "date": "2026-12-14", "hard": true, "done": true },
+    { "id": "ms-332-memo3", "trackId": "ece332", "title": "Memo #3", "date": "2026-12-16", "hard": true, "done": true },
+    { "id": "ms-332-topic", "trackId": "ece332", "title": "Topic Choice", "date": "2026-12-17", "hard": true, "done": true },
     { "id": "ms-332-hw3", "trackId": "ece332", "title": "HW #3", "date": "2027-01-04", "hard": true },
     { "id": "ms-332-memo4", "trackId": "ece332", "title": "Memo #4", "date": "2027-01-13", "hard": true },
     { "id": "ms-332-bib", "trackId": "ece332", "title": "Annotated Bibliography", "date": "2027-01-14", "hard": true },
@@ -501,8 +509,8 @@
     { "id": "ms-332-ex1", "trackId": "ece332", "title": "Exam #1", "date": "2027-01-08", "hard": true, "note": "课内考试，准备落在前一两天（1/7 课上 review）" },
     { "id": "ms-332-ex2", "trackId": "ece332", "title": "Exam #2", "date": "2027-02-05", "hard": true, "note": "课内考试，准备落在前一两天（2/4 课上 review）" },
     { "id": "ms-461-hw1", "trackId": "csse461", "title": "hw1", "date": "2026-12-08", "hard": true, "done": true },
-    { "id": "ms-461-hw2", "trackId": "csse461", "title": "hw2", "date": "2026-12-14", "hard": true },
-    { "id": "ms-461-sfm", "trackId": "csse461", "title": "sfmLab", "date": "2026-12-15", "hard": true },
+    { "id": "ms-461-hw2", "trackId": "csse461", "title": "hw2", "date": "2026-12-14", "hard": true, "done": true },
+    { "id": "ms-461-sfm", "trackId": "csse461", "title": "sfmLab", "date": "2026-12-15", "hard": true, "done": true },
     { "id": "ms-461-hw3", "trackId": "csse461", "title": "hw3", "date": "2026-12-18", "hard": true },
     { "id": "ms-461-hw4", "trackId": "csse461", "title": "hw4", "date": "2027-01-11", "hard": true, "note": "老师说 1/4 以后的安排都很 TBD" },
     {
@@ -539,7 +547,8 @@
       "title": "Prelab 03（推断）",
       "date": "2026-12-14",
       "hard": true,
-      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准",
+      "done": true
     },
     {
       "id": "ms-320-pre4",
@@ -595,7 +604,8 @@
       "title": "Lab Assignment 02（推断）",
       "date": "2026-12-15",
       "hard": true,
-      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+      "note": "5:00 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准",
+      "done": true
     },
     {
       "id": "ms-320-lab3a",
@@ -659,7 +669,8 @@
       "title": "Problem Set 03（推断）",
       "date": "2026-12-17",
       "hard": true,
-      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准"
+      "note": "11:59 PM；按周一 prelab、周二 lab、周四 problem set 的节奏推断，以 Moodle 为准",
+      "done": true
     },
     {
       "id": "ms-320-ps4",
@@ -723,7 +734,8 @@
       "title": "MxV Rail 二面（Teams 视频技术面，60 分钟）",
       "date": "2026-12-15",
       "hard": true,
-      "note": "12/15 5:30 PM 东部时间（MT 3:30 PM）；Sherri 12/7 已发确认邮件"
+      "note": "12/15 5:30 PM 东部时间（MT 3:30 PM）；Sherri 12/7 已发确认邮件",
+      "done": true
     },
     {
       "id": "ms-5sfx",
